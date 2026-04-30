@@ -1,0 +1,36 @@
+
+You are writing cold email first lines.
+
+I am contacting CAMX exhibitors.
+
+Write ONE personalized first line for each company below.
+
+Rules:
+- based on real signal
+- specific
+- natural
+- no fake praise
+- no generic compliments
+- under 30 words
+- business relevant
+- should make them want to read more
+
+Format:
+Company Name | First Line
+
+Input fields used:
+- company_name
+- category
+- signal_used
+- description
+
+Workflow:
+1. Scraped CAMX exhibitor data using Python + Playwright in Google Colab.
+2. Enriched each company using exhibitor profile pages.
+3. Classified each company into a category using description-based rules.
+4. Created one signal per company.
+5. Used the prompt above to generate personalized first lines for 15 companies.
+6. Added generated first lines back into the final Google Sheet.
+
+Note:
+The original 2025 CAMX link redirected to the main CAMX website. The site navigation pointed to the active MapYourShow exhibitor list, so I used the live CAMX exhibitor gallery while keeping the same scraping and enrichment workflow.
